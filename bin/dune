@@ -1,0 +1,4 @@
+(executable
+ (public_name ocaml-nptel)
+ (name main)
+ (libraries ocaml_nptel))
